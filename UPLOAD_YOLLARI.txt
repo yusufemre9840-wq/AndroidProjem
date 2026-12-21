@@ -1,0 +1,13 @@
+GitHub deposunun ana dizinine bu arşivin içeriğini klasör yapısını koruyarak yükle.
+
+Gerekli yapı:
+build.gradle.kts
+settings.gradle.kts
+gradle.properties
+app/build.gradle.kts
+app/src/main/AndroidManifest.xml
+app/src/main/java/com/soyoai/app/MainActivity.kt
+.github/workflows/build-apk.yml
+
+README_YUKLEME.txt yalnızca açıklama dosyasıdır.
+Bu paket APK değil, APK derlemek için kaynak projedir.
